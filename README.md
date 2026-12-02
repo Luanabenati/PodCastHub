@@ -12,6 +12,7 @@ Desenvolver um site utilizando HTML e CSS, aplicando os conhecimentos adquiridos
 
 - HTML5 – estruturação da página.
 - CSS3 – estilização e organização visual.
+- PHP
 
 ## ⚙️ Funcionalidades
 
